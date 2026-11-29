@@ -328,7 +328,7 @@ document.getElementById('ck-apri').onclick=e=>{e.preventDefault();if(c){document
 <script>/* «Vedi esempio» porta dentro Ceck come ospite: passa la provenienza dell'annuncio (29/11/2026) */
 (function(){var p={};try{p=JSON.parse(sessionStorage.getItem('ceck_prov')||'{}')||{}}catch(e){}var q;try{q=new URLSearchParams(location.search)}catch(e){}
 document.querySelectorAll('a.vedi').forEach(function(a){try{var u=new URL(a.href);['utm_source','utm_campaign','gclid'].forEach(function(k){var v=(q&&q.get(k))||p[k];if(v&&!u.searchParams.get(k))u.searchParams.set(k,String(v).slice(0,120))});
-u.searchParams.set('da',(p.da||document.referrer||location.href).slice(0,300));a.href=u.toString()}catch(e){}
+u.searchParams.set('da',(p.da||document.referrer||location.href).slice(0,300));var cc='';try{cc=(q&&q.get('c'))||localStorage.getItem('ceck_codice')||''}catch(e){}cc=cc.replace(/[^A-Za-z0-9]/g,'').slice(0,12);if(cc)u.searchParams.set('c',cc);a.href=u.toString()}catch(e){}
  a.addEventListener('click',function(){a.textContent='Apro l’esempio…';a.style.opacity='.8'})})})();</script>
 <script src="/provenienza.js" defer></script>
 </body>
