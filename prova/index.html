@@ -208,7 +208,7 @@ footer a{color:var(--grigio)}
    <div class="tit"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M9 11v2M15 11v2"/></svg></span><h3>Falegnameria e montaggio</h3></div>
    <p class="desc">Sopralluogo, rilievi, prese, misure, porte, cornici e battiscopa.</p>
    <ul><li>Rilievo prima del montaggio</li><li>Foto e difetti sulla piantina</li><li>Materiale da ordinare</li><li>Rapportino automatico</li></ul>
-   <a class="vedi" href="/falegnami/">Vedi esempio →</a>
+   <a class="vedi" href="https://app.ceck.me/esempio/falegnami?lang=it">Vedi esempio →</a>
   </div>
  </article>
  <article class="carta">
@@ -217,7 +217,7 @@ footer a{color:var(--grigio)}
    <div class="tit"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span><h3>Ristrutturazione appartamento</h3></div>
    <p class="desc">Ore di lavoro, avanzamento, lavorazioni, materiali e rapportino giornaliero.</p>
    <ul><li>Ore registrate per squadra</li><li>Lavorazioni per locale</li><li>Avanzamento del cantiere</li><li>Materiali e consumabili</li></ul>
-   <a class="vedi" href="/civile-it.html">Vedi esempio →</a>
+   <a class="vedi" href="https://app.ceck.me/esempio/edilizia?lang=it">Vedi esempio →</a>
   </div>
  </article>
  <article class="carta">
@@ -226,7 +226,7 @@ footer a{color:var(--grigio)}
    <div class="tit"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/></svg></span><h3>Cartongesso e tinteggiatura</h3></div>
    <p class="desc">Planning, impedimenti, materiali e controllo delle lavorazioni.</p>
    <ul><li>Planning del cantiere</li><li>Ostacoli e blocchi</li><li>Consumabili e materiali</li><li>Ore della squadra</li></ul>
-   <a class="vedi" href="/cartongesso/">Vedi esempio →</a>
+   <a class="vedi" href="https://app.ceck.me/esempio/cartongesso?lang=it">Vedi esempio →</a>
   </div>
  </article>
  <article class="carta">
@@ -235,7 +235,7 @@ footer a{color:var(--grigio)}
    <div class="tit"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 15l2 5h14l2-5zM5 15V9h14v6M9 9V5h6v4M12 2v3"/></svg></span><h3>Allestimento navale</h3></div>
    <p class="desc">Remark, qualità, controlli e presentazione al cliente su cantieri complessi.</p>
    <ul><li>Remark con stato</li><li>Difetti da correggere</li><li>Controllo qualità</li><li>Avanzamento e presentazione</li></ul>
-   <a class="vedi" href="/navale-it.html">Vedi esempio →</a>
+   <a class="vedi" href="https://app.ceck.me/esempio/navale?lang=it">Vedi esempio →</a>
   </div>
  </article>
 </section>
@@ -324,6 +324,11 @@ document.getElementById('ck-apri').onclick=e=>{e.preventDefault();if(c){document
   e.preventDefault();var via=false,vai=function(){if(!via){via=true;inviato=true;f.submit()}};
   setTimeout(vai,800);try{gtag('event','conversion',{send_to:C.ADS_LEAD,transport_type:'beacon',event_callback:vai})}catch(x){vai()}});
 })();</script>
+<script>/* «Vedi esempio» porta dentro Ceck come ospite: passa la provenienza dell'annuncio (29/11/2026) */
+(function(){var p={};try{p=JSON.parse(sessionStorage.getItem('ceck_prov')||'{}')||{}}catch(e){}var q;try{q=new URLSearchParams(location.search)}catch(e){}
+document.querySelectorAll('a.vedi').forEach(function(a){try{var u=new URL(a.href);['utm_source','utm_campaign','gclid'].forEach(function(k){var v=(q&&q.get(k))||p[k];if(v&&!u.searchParams.get(k))u.searchParams.set(k,String(v).slice(0,120))});
+u.searchParams.set('da',(p.da||document.referrer||location.href).slice(0,300));a.href=u.toString()}catch(e){}
+ a.addEventListener('click',function(){a.textContent='Apro l’esempio…';a.style.opacity='.8'})})})();</script>
 <script src="/provenienza.js" defer></script>
 </body>
 </html>
