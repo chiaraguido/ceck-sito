@@ -153,6 +153,7 @@ footer a{color:var(--grigio)}
  .fid div{font-size:13.5px;padding:10px;gap:8px}.fid svg{width:30px;height:30px}
  .firma span{font-size:18px;padding:8px 14px}
 }
+.campo-codice:not(:placeholder-shown){text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -261,7 +262,7 @@ footer a{color:var(--grigio)}
      <button type="button" class="occhio" aria-label="Mostra la password" onclick="var p=document.getElementById('pw');p.type=p.type==='password'?'text':'password'"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
      <small>Almeno 10 caratteri.</small></div>
     <div class="campo" style="margin-top:2px"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v12H3z"/><path d="M9 21v-6h6v6"/></svg>
-     <input name="codice" maxlength="12" placeholder="Hai un codice? (facoltativo)" autocapitalize="characters" spellcheck="false" aria-label="Codice (facoltativo)" style="text-transform:uppercase;letter-spacing:1px"
+     <input name="codice" maxlength="12" placeholder="Codice (se ce l'hai)" autocapitalize="characters" spellcheck="false" aria-label="Codice (facoltativo)" class="campo-codice" style="letter-spacing:1px"
       oninput="var g=document.querySelector('a.google');if(g){var u=new URL(g.href);var c=this.value.replace(/[^A-Za-z0-9]/g,'').slice(0,12);if(c)u.searchParams.set('c',c);else u.searchParams.delete('c');g.href=u.toString()}">
      <small>Se te l'ha dato qualcuno, ad esempio in un video.</small></div>
     <button class="inizia">Inizia la prova gratuita →</button>
