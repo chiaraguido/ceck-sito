@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ceck · le chantier en main, pas en tête · essai gratuit 21 jours</title>
+<meta name="description" content="Heures de l’équipe, défauts avec photo sur le plan, matériel à commander, avancement et rapport de chantier. Essayez Ceck gratuitement pendant 21 jours, sans carte bancaire et même sans e-mail.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ceck.me/fr/prova/">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<style>
+:root{--navy:#0F2A44;--arancio:#F28C28;--arancio2:#e9731a;--ink:#14202e;--grigio:#56657a;--fondo:#f6f7f9;--verde:#2f9e44}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.45}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+/* testata */
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:52px;height:52px;flex:none}
+.logo b{display:block;font-size:34px;line-height:1;letter-spacing:-.02em;color:var(--navy)}
+.logo small{display:block;font-size:14px;color:var(--ink);margin-top:3px}
+.entra{font-weight:700;text-decoration:none;border:2px solid var(--navy);color:var(--navy);padding:8px 16px;border-radius:10px;font-size:15px}
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,#fff 0%,#f3f5f8 100%);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding-bottom:36px}
+h1{font-size:clamp(40px,5.6vw,68px);line-height:1.02;letter-spacing:-.035em;margin:14px 0 18px;color:var(--navy)}
+h1 em{font-style:normal;color:var(--arancio);display:inline-block;position:relative}
+h1 em:after{content:"";position:absolute;left:0;right:12%;bottom:-8px;height:6px;border-radius:6px;background:var(--arancio);opacity:.85}
+.lead{font-size:clamp(18px,1.9vw,21px);max-width:31em;margin:0 0 26px}
+.icone{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:560px}
+.icone div{text-align:center;font-size:14px;line-height:1.25}
+.icone svg{width:38px;height:38px;stroke:var(--ink);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
+.icone b{display:block;font-size:15px}
+.icone span{color:var(--grigio);font-size:13px}
+.visual{position:relative;min-height:470px}
+.foto-hero{position:absolute;right:-22px;top:0;bottom:0;width:78%;border-radius:22px 0 0 22px;background:url(/prova/hero.jpg) center/cover;box-shadow:0 20px 50px #0f2a4422}
+.foto-hero:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,#f3f5f8 0%,#f3f5f800 35%)}
+.tel{position:absolute;left:0;top:18px;width:255px;border:9px solid #111;border-radius:36px;background:#fff;box-shadow:0 25px 60px #0f2a4440;overflow:hidden;z-index:2}
+.tel .barra{display:flex;justify-content:space-between;font-size:11px;font-weight:700;padding:7px 16px 2px}
+.tel .tlogo{display:flex;justify-content:center;align-items:center;gap:6px;padding:4px 0 8px;font-weight:900;font-size:20px;color:var(--navy)}
+.tel .tlogo svg{width:22px;height:22px}
+.tel .sel{font-size:12px;text-align:center;border-top:1px solid #eee;border-bottom:1px solid #eee;padding:6px;color:#333}
+.tel .gr{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;background:#f4f6f9}
+.tel .gr div{background:#fff;border-radius:12px;padding:9px 6px;text-align:center;font-size:11.5px;box-shadow:0 2px 6px #0001}
+.tel .gr svg{width:22px;height:22px;stroke:var(--arancio);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 3px}
+.tel .gr .ok svg{stroke:var(--verde)}
+.tel .gr b{display:block;font-size:15px;color:var(--ink)}
+.tel .gr .lungo{grid-column:1/3;display:flex;gap:9px;align-items:center;text-align:left}
+.tel .gr .lungo svg{margin:0}
+.tel .nav{display:grid;grid-template-columns:repeat(4,1fr);font-size:10px;text-align:center;padding:7px 4px 10px;border-top:1px solid #eee}
+.tel .nav svg{width:18px;height:18px;stroke:#667;fill:none;stroke-width:2;display:block;margin:0 auto 2px}
+.tel .nav .on{color:var(--arancio)}.tel .nav .on svg{stroke:var(--arancio)}
+/* mestieri */
+.sez{padding:46px 0 10px;text-align:center}
+.sez h2{font-size:clamp(30px,3.6vw,44px);letter-spacing:-.025em;margin:0;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:22px}
+.sez h2:before,.sez h2:after{content:"";height:3px;width:min(110px,12vw);background:var(--arancio);border-radius:3px}
+.sez p{font-size:19px;margin:8px 0 0}
+.carte{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:28px 0 46px}
+.carta{background:#fff;border-radius:16px;box-shadow:0 6px 22px #0f2a441a;overflow:hidden;display:flex;flex-direction:column;text-align:left}
+.carta img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.carta .corpo{padding:0 18px 20px;display:flex;flex-direction:column;flex:1}
+.carta .tit{display:flex;gap:12px;align-items:flex-start;margin-top:-24px}
+.carta .ic{width:52px;height:52px;flex:none;border-radius:50%;background:var(--arancio);border:4px solid #fff;display:flex;align-items:center;justify-content:center}
+.carta .ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.carta h3{margin:28px 0 0;font-size:21px;line-height:1.12;letter-spacing:-.01em}
+.carta .desc{font-size:15.5px;margin:12px 0 10px;min-height:4.4em}
+.carta ul{list-style:none;padding:0;margin:0 0 18px;font-size:14.5px}
+.carta li{padding-left:26px;position:relative;margin:5px 0}
+.carta li:before{content:"";position:absolute;left:2px;top:4px;width:12px;height:7px;border-left:3px solid var(--verde);border-bottom:3px solid var(--verde);transform:rotate(-45deg)}
+.vedi{margin-top:auto;display:block;text-align:center;background:var(--arancio);color:#fff;text-decoration:none;font-weight:800;font-size:17px;padding:11px;border-radius:999px}
+.vedi:hover{background:var(--arancio2)}
+/* prova */
+.prova{background:linear-gradient(135deg,#0f2a44,#163a5e);color:#fff;border-radius:22px;display:grid;grid-template-columns:1fr 1.1fr;gap:0;overflow:hidden}
+.prova .sx{padding:46px 48px;border-right:1px solid #ffffff33;display:flex;flex-direction:column;justify-content:center}
+.prova h2{font-size:clamp(34px,3.8vw,48px);line-height:1.04;letter-spacing:-.03em;margin:0 0 18px}
+.prova .sx p{font-size:20px;margin:0}
+.prova .sx p:after{content:"";display:block;width:200px;height:4px;border-radius:4px;background:var(--arancio);margin-top:10px}
+.prova .dx{padding:34px 48px}
+.google{display:flex;align-items:center;justify-content:center;gap:12px;background:#fff;color:#1f1f1f;text-decoration:none;font-weight:700;font-size:19px;padding:13px;border-radius:999px}
+.google svg{width:26px;height:26px}
+.oppure{display:flex;align-items:center;gap:12px;font-size:15px;margin:16px 0;color:#dfe7f1}
+.oppure:before,.oppure:after{content:"";flex:1;height:1px;background:#ffffff55}
+.campo{position:relative;margin-bottom:12px}
+.campo svg{position:absolute;left:16px;top:24px;transform:translateY(-50%);width:20px;height:20px;stroke:#667;fill:none;stroke-width:2}
+.campo input{width:100%;font-size:17px;padding:13px 46px 13px 46px;border-radius:10px;border:0;color:var(--ink)}
+.campo button.occhio{position:absolute;right:10px;top:24px;transform:translateY(-50%);background:none;border:0;cursor:pointer;padding:6px}
+.campo button.occhio svg{position:static;transform:none}
+.campo small{display:block;font-size:13px;color:#cfdbe8;margin-top:4px}
+.inizia{width:100%;border:0;cursor:pointer;background:var(--arancio);color:#fff;font-weight:800;font-size:21px;padding:14px;border-radius:999px;margin-top:6px;font-family:inherit}
+.inizia:hover{background:var(--arancio2)}
+.nota{font-size:13px;color:#cfdbe8;margin:10px 0 0;text-align:center}
+.nota a{color:#fff}
+/* fiducia */
+.fid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:26px 0}
+.fid div{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 3px 12px #0f2a4412;font-size:16px;line-height:1.25}
+.fid svg{width:38px;height:38px;flex:none;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.firma{text-align:center;padding:10px 0 40px}
+.firma span{display:inline-block;font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-size:clamp(20px,2.6vw,30px);transform:rotate(-2deg);background:#f1f2f4;padding:10px 26px;border-radius:8px}
+.firma span:after{content:"";display:block;height:4px;width:60%;margin:4px 0 0 30%;border-radius:4px;background:var(--arancio)}
+footer{border-top:1px solid #e3e6ea;padding:18px 0 90px;font-size:14px;color:var(--grigio);text-align:center}
+footer a{color:var(--grigio)}
+@media (max-width:980px){
+ .hero .w{grid-template-columns:1fr}
+ .visual{min-height:440px}
+ .foto-hero{width:70%}
+ .carte{grid-template-columns:1fr 1fr}
+ .prova{grid-template-columns:1fr}
+ .prova .sx{border-right:0;border-bottom:1px solid #ffffff33;padding:34px 26px}
+ .prova .dx{padding:28px 26px}
+ .fid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+ .w{padding:0 14px}
+ .top{padding:12px 0}
+ .logo b{font-size:30px}.logo svg{width:44px;height:44px}.logo small{font-size:12.5px}
+ .entra{padding:6px 12px;font-size:14px}
+ .hero .w{display:block;position:relative;padding-bottom:18px}
+ .hero .w>div:first-child{position:relative;z-index:3;max-width:56%}
+ h1{font-size:27px;margin:6px 0 12px}
+ .lead{font-size:14.5px;margin-bottom:16px}
+ .visual{position:absolute;right:0;top:0;width:44%;height:100%;min-height:0}
+ .foto-hero{right:-14px;width:100%;border-radius:0;opacity:.9}
+ .foto-hero:after{background:linear-gradient(90deg,#f3f5f8 0%,#f3f5f800 45%)}
+ .tel{width:136px;left:auto;right:-4px;top:8px;border-width:6px;border-radius:24px;transform:none}
+ .tel .barra{display:none}.tel .tlogo{font-size:14px;padding:6px 0 4px}.tel .tlogo svg{width:15px;height:15px}
+ .tel .sel{font-size:9px;padding:3px}.tel .gr{gap:5px;padding:6px}.tel .gr div{font-size:8.5px;padding:5px 3px;border-radius:8px}
+ .tel .gr b{font-size:11px}.tel .gr svg{width:15px;height:15px}.tel .gr .lungo b{font-size:9px!important}
+ .tel .nav{font-size:8px;padding:4px 2px 6px}.tel .nav svg{width:13px;height:13px}
+ .icone{position:relative;z-index:3;grid-template-columns:repeat(5,1fr);gap:0;max-width:none;width:calc(100vw - 28px);background:#fff;border-radius:14px;box-shadow:0 4px 16px #0f2a441c;padding:10px 4px;margin-top:150px}
+ .icone div{border-right:1px solid #e6e9ee;padding:0 3px;font-size:11.5px}.icone div:last-child{border-right:0}
+ .icone svg{width:28px;height:28px;margin-bottom:3px}.icone b{font-size:12.5px}.icone span{font-size:11px}
+ .sez{padding:24px 0 0}.sez h2{font-size:25px;gap:10px}.sez h2:before,.sez h2:after{width:34px}.sez p{font-size:15px}
+ .carte{grid-template-columns:1fr;gap:12px;padding:18px 0 26px}
+ .carta{flex-direction:row}
+ .carta img{width:40%;aspect-ratio:auto;height:auto;min-height:100%;object-fit:cover}
+ .carta .corpo{padding:12px 12px 12px;width:60%}
+ .carta .tit{margin-top:0;gap:8px;align-items:center}
+ .carta .ic{width:36px;height:36px;border-width:0;border-radius:9px}.carta .ic svg{width:20px;height:20px}
+ .carta h3{margin:0;font-size:16.5px}
+ .carta .desc{font-size:13.5px;margin:6px 0;min-height:0}
+ .carta ul{font-size:13px;margin:0 0 10px}.carta li{margin:2px 0;padding-left:22px}.carta li:nth-child(4){display:none}
+ .vedi{font-size:15px;padding:8px}
+ .prova{grid-template-columns:1fr}
+ .prova .sx{padding:24px 20px 18px;border-right:0;border-bottom:1px solid #ffffff33}
+ .prova h2{font-size:30px;margin-bottom:10px}.prova .sx p{font-size:17px}
+ .prova .dx{padding:20px}
+ .google{font-size:17px;padding:11px}
+ .inizia{font-size:19px}
+ .fid{grid-template-columns:1fr 1fr;gap:8px;padding:18px 0}
+ .fid div{font-size:13.5px;padding:10px;gap:8px}.fid svg{width:30px;height:30px}
+ .firma span{font-size:18px;padding:8px 14px}
+}
+.campo-codice:not(:placeholder-shown){text-transform:uppercase}
+</style>
+</head>
+<body>
+<header class="w top">
+ <a class="logo" href="/" aria-label="Ceck">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#0F2A44"/><g transform="translate(14 14) scale(.72)"><path d="M70.6 74.5 A32 32 0 1 1 70.6 25.5" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/><path d="M36 52 L49 65 L88 26" fill="none" stroke="#F28C28" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+  <span><b>Ceck</b><small>Gestion de chantier simple et rapide</small></span>
+ </a>
+ <a class="entra" href="https://app.ceck.me/accedi?lang=fr">Se connecter</a>
+</header>
+
+<section class="hero">
+ <div class="w">
+  <div>
+   <h1>Le chantier en main.<br><em>Pas en tête.</em></h1>
+   <p class="lead">Heures, matériel, travaux à reprendre et rapports de chantier. Tout dans le téléphone, sans courir après les papiers et les messages.</p>
+   <div class="icone">
+    <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Heures</b><span>de l’équipe</span></div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Défauts</b><span>photo et point</span></div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/></svg><b>Matériel</b><span>à commander</span></div>
+    <div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/></svg><b>Avancement</b><span>du chantier</span></div>
+    <div><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h5"/></svg><b>Rapport</b><span>automatique</span></div>
+   </div>
+  </div>
+  <div class="visual" aria-hidden="true">
+   <div class="foto-hero"></div>
+   <div class="tel">
+    <div class="barra"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="tlogo"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#0F2A44"/><g transform="translate(14 14) scale(.72)"><path d="M70.6 74.5 A32 32 0 1 1 70.6 25.5" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/><path d="M36 52 L49 65 L88 26" fill="none" stroke="#F28C28" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Ceck</div>
+    <div class="sel">Chantier : <b>Résidence Magnolia</b> ▾</div>
+    <div class="gr">
+     <div><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0112 0v2M16 5a3 3 0 010 6M18 14a5 5 0 013 5v1"/></svg>Heures<b>32 h</b></div>
+     <div><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>À reprendre<b>5</b></div>
+     <div class="ok"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Travail fait<b>62%</b></div>
+     <div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Fin des travaux<b>12/12</b></div>
+     <div class="lungo"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg><span>Matériel pour demain<br><b style="font-size:12px">Colle C2 – 6 sacs</b></span></div>
+    </div>
+    <div class="nav"><div class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Chantier</div><div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Heures</div><div><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Remark</div><div><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Plus</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="w sez">
+ <h2>Ceck s’adapte à votre métier</h2>
+ <p>Regardez <b>4 exemples</b> et voyez comment il peut simplifier le vôtre.</p>
+</section>
+
+<section class="w carte">
+ <article class="carta">
+  <img src="/prova/falegnameria.jpg" alt="Menuisier qui pose une plinthe" width="537" height="356" loading="lazy">
+  <div class="corpo">
+   <div class="tit"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M9 11v2M15 11v2"/></svg></span><h3>Menuiserie et pose</h3></div>
+   <p class="desc">Visite, relevés, prises, mesures, portes, encadrements et plinthes.</p>
+   <ul><li>Relevé avant la pose</li><li>Photos et défauts sur le plan</li><li>Matériel à commander</li><li>Rapport automatique</li></ul>
+   <a class="vedi" href="https://app.ceck.me/esempio/falegnami?lang=fr">Voir l’exemple →</a>
+  </div>
+ </article>
+ <article class="carta">
+  <img src="/prova/ristrutturazione.jpg" alt="Pose de carrelage dans une salle de bain" width="537" height="356" loading="lazy">
+  <div class="corpo">
+   <div class="tit"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span><h3>Rénovation d’appartement</h3></div>
+   <p class="desc">Heures de travail, avancement, tâches, matériel et rapport journalier.</p>
+   <ul><li>Heures enregistrées par équipe</li><li>Tâches par pièce</li><li>Avancement du chantier</li><li>Matériel et consommables</li></ul>
+   <a class="vedi" href="https://app.ceck.me/esempio/edilizia?lang=fr">Voir l’exemple →</a>
+  </div>
+ </article>
+ <article class="carta">
+  <img src="/prova/cartongesso.jpg" alt="Ponçage d’une cloison en plaques de plâtre" width="537" height="356" loading="lazy">
+  <div class="corpo">
+   <div class="tit"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/></svg></span><h3>Plâtrerie et peinture</h3></div>
+   <p class="desc">Planning, empêchements, matériel et contrôle des tâches.</p>
+   <ul><li>Planning du chantier</li><li>Obstacles et blocages</li><li>Consommables et matériel</li><li>Heures de l’équipe</li></ul>
+   <a class="vedi" href="https://app.ceck.me/esempio/cartongesso?lang=fr">Voir l’exemple →</a>
+  </div>
+ </article>
+ <article class="carta">
+  <img src="/prova/navale.jpg" alt="Aménagement du restaurant à bord d’un navire" width="537" height="356" loading="lazy">
+  <div class="corpo">
+   <div class="tit"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 15l2 5h14l2-5zM5 15V9h14v6M9 9V5h6v4M12 2v3"/></svg></span><h3>Aménagement naval</h3></div>
+   <p class="desc">Remarks, qualité, contrôles et présentation au client sur des chantiers complexes.</p>
+   <ul><li>Remarks avec statut</li><li>Défauts à corriger</li><li>Contrôle qualité</li><li>Avancement et présentation</li></ul>
+   <a class="vedi" href="https://app.ceck.me/esempio/navale?lang=fr">Voir l’exemple →</a>
+  </div>
+ </article>
+</section>
+
+<section class="w" id="prova">
+ <div class="prova">
+  <div class="sx">
+   <h2>Essayez Ceck gratuitement pendant 21 jours</h2>
+   <p>Sans carte bancaire.<br>Même sans e-mail.</p>
+   <div style="margin-top:18px;font-size:20px"><b>Ensuite dès 5 € par mois</b><br><small style="font-size:15px;opacity:.85">seul, jusqu’à 3 chantiers · résiliable à tout moment</small></div>
+  </div>
+  <div class="dx">
+   <a class="google ck-prova" href="https://app.ceck.me/google?lang=fr"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Continuer avec Google</a>
+   <div class="oppure">ou inscrivez-vous sans e-mail</div>
+   <form id="iscrizione" method="post" action="https://app.ceck.me/iscriviti">
+    <input type="hidden" name="lang" value="fr"><input type="hidden" name="privacy" value="1">
+    <input type="hidden" name="utm_source" value=""><input type="hidden" name="utm_campaign" value=""><input type="hidden" name="gclid" value=""><input type="hidden" name="pagina" value="">
+    <div class="campo"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0116 0v2"/></svg>
+     <input name="email" required minlength="3" maxlength="254" placeholder="Choisissez un pseudo" autocomplete="username" autocapitalize="none" spellcheck="false" aria-label="Pseudo (ou votre e-mail)">
+     <small>3 à 30 lettres ou chiffres, sans espaces. Votre e-mail convient aussi.</small></div>
+    <div class="campo"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
+     <input id="pw" type="password" name="password" required minlength="10" maxlength="256" placeholder="Choisissez un mot de passe" autocomplete="new-password" aria-label="Mot de passe (au moins 10 caractères)">
+     <button type="button" class="occhio" aria-label="Afficher le mot de passe" onclick="var p=document.getElementById('pw');p.type=p.type==='password'?'text':'password'"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+     <small>Au moins 10 caractères.</small></div>
+    <div class="campo" style="margin-top:2px"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v12H3z"/><path d="M9 21v-6h6v6"/></svg>
+     <input name="codice" maxlength="12" placeholder="Code (si vous en avez un)" autocapitalize="characters" spellcheck="false" aria-label="Code (facultatif)" class="campo-codice" style="letter-spacing:1px"
+      oninput="var g=document.querySelector('a.google');if(g){var u=new URL(g.href);var c=this.value.replace(/[^A-Za-z0-9]/g,'').slice(0,12);if(c)u.searchParams.set('c',c);else u.searchParams.delete('c');g.href=u.toString()}">
+     <small>Si quelqu’un vous l’a donné, par exemple dans une vidéo.</small></div>
+    <button class="inizia">Commencer l’essai gratuit →</button>
+    <p class="nota">En créant le compte, vous acceptez les <a href="/cgu-fr.html">conditions</a> et la <a href="/privacy-fr.html">politique de confidentialité</a>.</p>
+   </form>
+  </div>
+ </div>
+</section>
+  <!-- porta-cliente:inizio --><section class="w porta-cliente" style="background:#FFD400;border:3px solid #0F2A44;border-radius:12px;padding:20px 24px;margin:18px auto;color:#0F2A44;font-family:inherit;box-sizing:border-box"><b style="display:block;font-size:clamp(22px,2.6vw,32px);font-weight:900;line-height:1.25">🤝 Amenez un client : vous gagnez 20 % de ce qu’il paie, pour toujours.</b><span style="display:block;margin-top:8px;font-size:17px">Valable si vous êtes vous-même client de Ceck, avec un abonnement actif. Écrivez-nous : <a href="mailto:app@ceck.me" style="color:#0F2A44;font-weight:800">app@ceck.me</a></span></section><!-- porta-cliente:fine -->
+  
+
+<section class="w fid">
+ <div><svg viewBox="0 0 24 24" stroke="#2f9e44"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Aucune obligation d’achat</div>
+ <div><svg viewBox="0 0 24 24" stroke="#14202e"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>Fonctionne sur téléphone et PC</div>
+ <div><svg viewBox="0 0 24 24" stroke="#14202e"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="9" r="2"/><circle cx="19" cy="9" r="2"/><path d="M7 20v-2a5 5 0 0110 0v2M1.5 18a3.5 3.5 0 016 0M16.5 18a3.5 3.5 0 016 0"/></svg>Seul ou avec votre équipe</div>
+ <div><svg viewBox="0 0 24 24" stroke="#F28C28"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Prêt en quelques minutes</div>
+</section>
+
+<div class="w firma"><span>Créé par un chef de chantier, après 43 ans d’expérience sur les chantiers.</span></div>
+
+<footer class="w">© Ceck · <a href="/">ceck.me</a> · <a href="/privacy-fr.html">Confidentialité</a> · <a href="/cgu-fr.html">Conditions générales</a> · <a href="mailto:app@ceck.me">app@ceck.me</a></footer>
+
+<!-- cookie:inizio -->
+<style>
+#ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:720px;margin:0 auto;background:#16181d;color:#fdffc9;padding:18px 20px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.35);font:15px/1.45 system-ui,sans-serif}
+#ck[hidden],#ck-pref[hidden]{display:none}#ck b{display:block;font-size:17px;margin-bottom:4px}#ck p{margin:0 0 12px}
+#ck .ck-tasti{display:flex;flex-wrap:wrap;gap:8px}#ck button{font:800 15px system-ui,sans-serif;border:0;border-radius:9px;padding:11px 16px;cursor:pointer}
+#ck-si,#ck-no,#ck-salva{background:#f4f99c;color:#16181d}#ck-scegli{background:none;color:#fdffc9;text-decoration:underline}
+#ck-pref{margin:0 0 12px}#ck-pref label{display:flex;gap:8px;align-items:center;margin:6px 0}#ck-pref input{width:20px;height:20px}
+.ck-link{color:inherit;text-decoration:underline;cursor:pointer;background:none;border:0;font:inherit;padding:0}
+</style>
+<div id="ck" role="dialog" aria-live="polite" aria-label="Cookie" hidden><b>Cookie</b><p>Nous utilisons des cookies pour savoir quoi améliorer dans ceck et sur cette page, et pour mesurer la publicité. Nous les activons seulement si vous acceptez. Vous pouvez changer d’avis à tout moment.</p><div id="ck-pref" hidden><label><input type="checkbox" checked disabled> <span>ceck (nécessaires)</span></label><label><input type="checkbox" id="ck-stat"> <span>Statistiques (Google Analytics, Microsoft Clarity)</span></label><label><input type="checkbox" id="ck-pub"> <span>Publicité (Google Ads)</span></label><button type="button" id="ck-salva">Enregistrer</button></div><div class="ck-tasti"><button type="button" id="ck-si">Tout accepter</button><button type="button" id="ck-no">Tout refuser</button><button type="button" id="ck-scegli">Choisir</button></div></div>
+<script>window.CECK_STRUMENTI={"GTM": "GTM-P9596T24", "GA": "", "ADS": "AW-18568911684", "CLARITY": "zc0w3xbqeo", "ISCRIZIONE": "https://8b6cb7dd.sibforms.com/serve/MUIFAMC5ZbaR1JMBwxaNW9eqUDl4E-7PiF0sJ2EMeZx-0ny4QEcK322Ls6FwqEb1a7sYpotYZI1GWwbp8TFUt3TzEcMc6Uh7tudpAABzewjDN7QimaiQCM2ushLLLx7kzof2Jsrfw29anw9p2kbRLH4xjoO_YGpq8uLy0MGsuVjj422LHsNIAendOdwGsoDDqvjGRS9ag5UzczcqQA==", "CAMPI": {"email": "EMAIL", "nome": "NOME", "citta": "CITTA", "ditta": "DITTA", "persone": "PERSONE", "lavoro": "LAVORO", "lingua": "LINGUA", "tipo": "TIPO", "codice": "CODICE"}, "ADS_LEAD": "AW-18568911684/cD0OCNDMhrgdEMS2rJZF"};</script>
+<script>(()=>{const C=window.CECK_STRUMENTI||{},K='ceck_consenso',MAX=182*864e5,B=document.getElementById('ck');
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+let g=false;
+function applica(c){const s=v=>v?'granted':'denied';
+gtag('consent','update',{analytics_storage:s(c.stat),ad_storage:s(c.pub),ad_user_data:s(c.pub),ad_personalization:s(c.pub)});
+if((c.stat&&C.GA||c.pub&&C.ADS)&&!g){g=true;const t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id='+(C.GA||C.ADS);document.head.appendChild(t);gtag('js',new Date());if(C.GA)gtag('config',C.GA);if(C.ADS)gtag('config',C.ADS)}
+if((c.stat||c.pub)&&C.GTM&&!window.ckGtm){window.ckGtm=1;dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});const t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtm.js?id='+C.GTM;document.head.appendChild(t)}
+if(c.stat&&C.CLARITY&&!window.clarity){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script',C.CLARITY)}
+if(window.clarity)window.clarity('consentv2',{ad_Storage:s(c.pub),analytics_Storage:s(c.stat)})}
+function salva(stat,pub){const c={stat,pub,t:Date.now()};try{localStorage.setItem(K,JSON.stringify(c))}catch(e){}applica(c);B.hidden=true}
+let c=null;try{c=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(c&&Date.now()-c.t<MAX)applica(c);else B.hidden=false;
+document.getElementById('ck-si').onclick=()=>salva(true,true);
+document.getElementById('ck-no').onclick=()=>salva(false,false);
+document.getElementById('ck-scegli').onclick=()=>{const p=document.getElementById('ck-pref');p.hidden=!p.hidden};
+document.getElementById('ck-salva').onclick=()=>salva(document.getElementById('ck-stat').checked,document.getElementById('ck-pub').checked);
+document.getElementById('ck-apri').onclick=e=>{e.preventDefault();if(c){document.getElementById('ck-stat').checked=!!c.stat;document.getElementById('ck-pub').checked=!!c.pub}B.hidden=false}})();</script>
+<script>/* codice di chi ti ha portato: ceck.me/...?c=CODICE, ricordato e mandato con l'iscrizione (Guido, 17/11/2026) */(function(){try{var q=new URLSearchParams(location.search).get('c');if(q&&/^[A-Za-z0-9]{4,12}$/.test(q))localStorage.setItem('ceck_codice',q.toUpperCase());var c=localStorage.getItem('ceck_codice');if(!c)return;document.querySelectorAll('form').forEach(function(f){if(f.querySelector('[name=email]')&&!f.querySelector('[name=codice]')){var i=document.createElement('input');i.type='hidden';i.name='codice';i.value=c;f.appendChild(i)}})}catch(e){}})();</script>
+<!-- cookie:fine -->
+<script>/* prova:js · codice invito e conversione Ads sul tasto (18/11/2026) */(function(){var c='';try{c=localStorage.getItem('ceck_codice')||''}catch(e){}document.querySelectorAll('a.ck-prova').forEach(function(a){if(c&&a.href.indexOf('&c=')<0)a.href+='&c='+encodeURIComponent(c);a.addEventListener('click',function(e){var C=window.CECK_STRUMENTI||{};try{if(!(window.gtag&&C.ADS_LEAD))return;var h=a.href,via=false,vai=function(){if(!via){via=true;location.href=h}};if(document.querySelector('script[src*=gtag]')&&!a.target&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();setTimeout(vai,800)}gtag('event','conversion',{send_to:C.ADS_LEAD,transport_type:'beacon',event_callback:vai})}catch(x){}})})})();</script>
+<script>/* modulo della pagina «prova» (29/11/2026): codice invito, provenienza dell'annuncio e conversione Ads all'invio */
+(function(){var f=document.getElementById('iscrizione');if(!f)return;
+ var p={};try{p=JSON.parse(sessionStorage.getItem('ceck_prov')||'{}')||{}}catch(e){}
+ var q;try{q=new URLSearchParams(location.search)}catch(e){}
+ function metti(n,v){var i=f.querySelector('[name="'+n+'"]');if(i&&v)i.value=String(v).slice(0,300)}
+ ['utm_source','utm_campaign','gclid'].forEach(function(k){metti(k,(q&&q.get(k))||p[k])});
+ metti('pagina',p.da||document.referrer||location.href);
+ var c='';try{c=(q&&q.get('c'))||localStorage.getItem('ceck_codice')||''}catch(e){}metti('codice',c.slice(0,12));
+ var inviato=false;
+ f.addEventListener('submit',function(e){if(inviato)return;var b=f.querySelector('.inizia');b.textContent='Patientez…';b.disabled=true;
+  var C=window.CECK_STRUMENTI||{};
+  if(!(window.gtag&&C.ADS_LEAD&&document.querySelector('script[src*=gtag]')))return;
+  e.preventDefault();var via=false,vai=function(){if(!via){via=true;inviato=true;f.submit()}};
+  setTimeout(vai,800);try{gtag('event','conversion',{send_to:C.ADS_LEAD,transport_type:'beacon',event_callback:vai})}catch(x){vai()}});
+})();</script>
+<script>/* «Vedi esempio» porta dentro Ceck come ospite: passa la provenienza dell'annuncio (29/11/2026) */
+(function(){var p={};try{p=JSON.parse(sessionStorage.getItem('ceck_prov')||'{}')||{}}catch(e){}var q;try{q=new URLSearchParams(location.search)}catch(e){}
+document.querySelectorAll('a.vedi').forEach(function(a){try{var u=new URL(a.href);['utm_source','utm_campaign','gclid'].forEach(function(k){var v=(q&&q.get(k))||p[k];if(v&&!u.searchParams.get(k))u.searchParams.set(k,String(v).slice(0,120))});
+u.searchParams.set('da',(p.da||document.referrer||location.href).slice(0,300));var cc='';try{cc=(q&&q.get('c'))||localStorage.getItem('ceck_codice')||''}catch(e){}cc=cc.replace(/[^A-Za-z0-9]/g,'').slice(0,12);if(cc)u.searchParams.set('c',cc);a.href=u.toString()}catch(e){}
+ a.addEventListener('click',function(){a.textContent='Ouverture de l’exemple…';a.style.opacity='.8'})})})();</script>
+<script src="/provenienza.js" defer></script>
+</body>
+</html>
