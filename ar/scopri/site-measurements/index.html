@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رفع القياسات في موقع البناء: الأبعاد على صورة الجدار | Ceck</title>
+<meta name="description" content="صوّر الجدار واكتب الأبعاد عليه، مع عدسة تُظهر النقطة بدقة. تبقى القياسات على الصورة ويراها كل الفريق.">
+<link rel="canonical" href="https://ceck.me/ar/scopri/site-measurements/"><link rel="alternate" hreflang="it" href="https://ceck.me/scopri/misure-sulla-foto/"><link rel="alternate" hreflang="fr" href="https://ceck.me/fr/scopri/releve-de-cotes-chantier/"><link rel="alternate" hreflang="en" href="https://ceck.me/en/scopri/site-measurements-on-photo/"><link rel="alternate" hreflang="es" href="https://ceck.me/es/scopri/mediciones-en-obra/"><link rel="alternate" hreflang="de" href="https://ceck.me/de/scopri/aufmass-baustelle/"><link rel="alternate" hreflang="pl" href="https://ceck.me/pl/scopri/pomiary-na-budowie/"><link rel="alternate" hreflang="ro" href="https://ceck.me/ro/scopri/releveu-masuratori-santier/"><link rel="alternate" hreflang="ar" href="https://ceck.me/ar/scopri/site-measurements/"><link rel="alternate" hreflang="tl" href="https://ceck.me/tl/scopri/sukat-sa-site/"><link rel="alternate" hreflang="x-default" href="https://ceck.me/en/scopri/site-measurements-on-photo/">
+<link rel="icon" href="/favicon.svg">
+<meta property="og:title" content="رفع القياسات في موقع البناء: الأبعاد على صورة الجدار | Ceck"><meta property="og:description" content="صوّر الجدار واكتب الأبعاد عليه، مع عدسة تُظهر النقطة بدقة. تبقى القياسات على الصورة ويراها كل الفريق."><meta property="og:image" content="https://ceck.me/scopri/img/misure.jpg">
+<script src="/provenienza.js" defer></script>
+<style>
+:root{--blu:#0F2A44;--giallo:#ffd43b;--arancio:#F28C28;--verde:#3fbf7f;--rosso:#ff5a4a;--crema:#fffbe6}
+*{box-sizing:border-box;margin:0}
+body{background:#d9dee6;font-family:"Arial Black","Helvetica Neue",Arial,sans-serif;color:var(--blu);padding:24px 0}
+.foglio{width:min(794px,100vw);aspect-ratio:794/1123;margin:0 auto 28px;background:#fff;position:relative;overflow:hidden;box-shadow:0 8px 30px rgba(15,42,68,.25);display:flex;flex-direction:column;container-type:inline-size;padding:5.5cqw 6cqw 4cqw}
+.num{position:absolute;top:5cqw;right:6cqw;background:var(--blu);color:var(--giallo);width:6cqw;height:6cqw;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.8cqw}
+h2{font-size:5.4cqw;line-height:1.15;letter-spacing:-.01em;max-width:80%}
+h2 em{font-style:normal;background:var(--giallo);padding:0 1cqw;border-radius:1cqw}
+.sotto{font-family:Arial,sans-serif;font-weight:700;font-size:2.15cqw;margin:1.6cqw 0 3cqw;color:#3d5168;line-height:1.35;max-width:85%}
+.ph{position:relative;border-radius:2cqw;overflow:hidden;aspect-ratio:16/9;flex:none}
+.ph>img{width:100%;height:100%;object-fit:cover;display:block}
+.corpo{flex:1;display:flex;flex-direction:column;gap:2.4cqw;margin-top:2.6cqw;min-height:0}
+.card{background:#fff;border:.25cqw solid #e3e7ee;border-radius:2cqw;padding:2.4cqw 2.8cqw;font-family:Arial,sans-serif;font-weight:700;font-size:1.8cqw;line-height:1.45;box-shadow:0 .8cqw 2.4cqw rgba(15,42,68,.08)}
+.card h4{font-family:"Arial Black",Arial;font-size:2cqw;margin-bottom:1cqw}
+.piede{display:flex;gap:1.4cqw;flex-wrap:wrap;margin-top:auto;padding-top:2cqw}
+.piede span{background:var(--crema);border:.25cqw solid var(--giallo);border-radius:10cqw;padding:.7cqw 1.8cqw;font-size:1.65cqw}
+.marchio{position:absolute;right:6cqw;bottom:3.4cqw;display:flex;align-items:center;gap:.8cqw;font-size:1.6cqw;opacity:.55}
+.marchio img{width:2.2cqw}
+.tag{display:inline-block;border-radius:6cqw;padding:.2cqw 1.2cqw;color:#fff;font-size:1.5cqw}
+.q{position:absolute;border-color:var(--giallo);border-style:solid;border-width:0}
+.q b{position:absolute;background:var(--blu);color:var(--giallo);font-size:1.7cqw;padding:.3cqw 1cqw;border-radius:.8cqw;white-space:nowrap}
+.qh{border-top-width:.45cqw}.qh::before,.qh::after{content:"";position:absolute;top:-1.3cqw;width:.45cqw;height:2.2cqw;background:var(--giallo)}.qh::before{left:0}.qh::after{right:0}
+.qh b{left:50%;top:0;transform:translate(-50%,-50%)}
+.qv{border-left-width:.45cqw}.qv::before,.qv::after{content:"";position:absolute;left:-1.3cqw;height:.45cqw;width:2.2cqw;background:var(--giallo)}.qv::before{top:0}.qv::after{bottom:0}
+.qv b{top:50%;left:0;transform:translate(-50%,-50%)}
+.cerchio{position:absolute;border:.6cqw solid var(--rosso);border-radius:50%;box-shadow:0 0 0 .3cqw #fff}
+.pin{position:absolute;width:3.6cqw;height:3.6cqw;background:var(--rosso);border-radius:50% 50% 50% 0;transform:translate(-50%,-100%) rotate(-45deg);display:flex;align-items:center;justify-content:center;border:.35cqw solid #fff;box-shadow:0 .5cqw 1cqw rgba(0,0,0,.3)}
+.pin i{transform:rotate(45deg);color:#fff;font-style:normal;font-size:1.7cqw}
+.riga{display:flex;align-items:center;gap:1.6cqw;margin:1cqw 0;font-size:1.9cqw}
+.riga>span:first-child{width:10cqw}
+.bar{flex:1;height:2.4cqw;border-radius:2cqw;background:#e9edf2;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:2cqw}
+.riga b{width:7cqw;text-align:right;font-size:2.4cqw}
+table{width:100%;border-collapse:collapse}
+.gantt th{font-size:1.5cqw;color:#7a8899;padding-bottom:.8cqw;font-weight:700}.gantt th:first-child{width:12cqw;text-align:left}
+.gantt td{padding:.4cqw .2cqw}
+.gantt td div{height:2.6cqw;border-radius:.7cqw;color:#fff;font-size:1.45cqw;display:flex;align-items:center;padding-left:.8cqw;white-space:nowrap;overflow:hidden}
+.lista li{list-style:none;display:flex;justify-content:space-between;gap:2cqw;padding:.8cqw 0;border-bottom:.2cqw solid #eef1f5}
+.doc td{padding:.8cqw 0;border-bottom:.2cqw solid #eef1f5}.doc td:last-child{text-align:right}
+.livelli{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2.4cqw;flex:1;min-height:0}
+.liv{border-radius:2cqw;overflow:hidden;border:.25cqw solid #e3e7ee;display:flex;flex-direction:column;background:#fff;min-height:0}
+.liv .img{flex:1;min-height:0;position:relative}
+.liv .img img{width:100%;height:100%;object-fit:cover;display:block}
+.liv .img img.disegno{object-fit:contain;padding:.8cqw}
+.liv p{padding:1.2cqw 1.8cqw;font-size:1.8cqw;color:#fff;line-height:1.25}
+.liv p small{display:block;font-family:Arial;font-weight:700;font-size:1.5cqw;opacity:.9}
+.gradino{border-radius:1.4cqw;padding:1.2cqw 2cqw;color:#fff;font-family:Arial;font-weight:700;font-size:1.75cqw;line-height:1.3}
+.gradino b{font-family:"Arial Black";font-size:2cqw;display:block}
+.cop{background:linear-gradient(160deg,var(--blu) 0 60%,#183c5f 100%);color:#fff}
+.cop h2{font-size:7cqw;color:#fff}.cop h2 em{color:var(--blu)}.cop .sotto{color:#cfe0f2;font-size:2.4cqw}
+.mosaico{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:1.8cqw;min-height:0}
+.mosaico div{border-radius:2cqw;overflow:hidden;position:relative;background:#fff}.mosaico img{width:100%;height:100%;object-fit:cover;display:block}
+.mosaico span{position:absolute;left:1.4cqw;bottom:1.4cqw;background:var(--giallo);color:var(--blu);font-size:1.8cqw;padding:.5cqw 1.4cqw;border-radius:1.4cqw}
+.cta{display:block;width:fit-content;margin:3cqw auto 0;background:var(--giallo);color:var(--blu);text-decoration:none;font-size:2.4cqw;padding:1.4cqw 4cqw;border-radius:1.6cqw;box-shadow:0 .5cqw 0 #c9a200}
+.call{position:absolute;background:var(--giallo);color:var(--blu);font-size:1.6cqw;padding:.5cqw 1.4cqw;border-radius:1.4cqw;box-shadow:0 .4cqw 1cqw rgba(0,0,0,.25);white-space:nowrap;z-index:2}
+.call::before{content:"";position:absolute;width:1.4cqw;height:1.4cqw;background:var(--giallo);transform:rotate(45deg)}
+.call.g::before{left:-.6cqw;top:calc(50% - .7cqw)}.call.d::before{right:-.6cqw;top:calc(50% - .7cqw)}.call.s::before{top:-.6cqw;left:calc(50% - .7cqw)}.call.b::before{bottom:-.6cqw;left:calc(50% - .7cqw)}
+.ph.alta{aspect-ratio:auto;flex:1;min-height:0}
+.corpo.fisso{flex:none}
+.cascata{flex:1;position:relative;display:flex;flex-direction:column;justify-content:space-evenly;padding-left:6cqw}
+.cliv{position:relative;display:flex;align-items:center;gap:2cqw}
+.cbox{width:48cqw;border-radius:1.6cqw;padding:2.2cqw 2.6cqw;color:#fff;font-family:Arial;font-weight:700;font-size:1.75cqw;line-height:1.3;box-shadow:0 .6cqw 0 rgba(0,0,0,.15)}
+.cbox b{font-family:"Arial Black";font-size:2.3cqw;display:block}
+.vede{font-family:Arial;font-weight:700;font-size:1.6cqw;color:#3d5168;white-space:nowrap}
+.gomito{position:absolute;left:-5.4cqw;top:-8.6cqw;width:4.6cqw;height:11.6cqw;border-left:.5cqw solid #9aa7b6;border-bottom:.5cqw solid #9aa7b6;border-bottom-left-radius:1.6cqw}
+.gomito::after{content:"▶";position:absolute;right:-1.6cqw;bottom:-1.55cqw;color:#9aa7b6;font-size:2.4cqw;line-height:1}
+.cfreccia{position:absolute;left:0;top:2cqw;bottom:16cqw;width:3.6cqw;background:linear-gradient(#0F2A44,#2f9c66);border-radius:2cqw 2cqw 0 0;display:flex;align-items:center;justify-content:center}
+.cfreccia::after{content:"";position:absolute;bottom:-3cqw;left:-1cqw;border:2.8cqw solid transparent;border-top:3cqw solid #2f9c66;border-bottom:0}
+.cfreccia span{writing-mode:vertical-rl;transform:rotate(180deg);color:#fff;font-family:Arial;font-weight:700;font-size:1.45cqw;white-space:nowrap}
+.cliente{margin-top:2cqw;border:.3cqw dashed #9aa7b6;border-radius:1.6cqw;padding:1.6cqw 2.4cqw;font-family:Arial;font-weight:700;font-size:1.7cqw}
+.cliente b{font-family:"Arial Black"}
+
+.barra{max-width:794px;margin:0 auto 18px;display:flex;justify-content:space-between;align-items:center;font-family:Arial,sans-serif;font-weight:700;padding:0 12px}
+.barra a{color:#0F2A44;text-decoration:none}.barra img{width:34px;border-radius:8px;vertical-align:middle;margin-right:8px}
+.testo{width:min(794px,100vw);margin:0 auto 28px;background:#fff;padding:34px 46px;font-family:Arial,sans-serif;color:#22364d;line-height:1.6;font-size:17px;box-shadow:0 8px 30px rgba(15,42,68,.12)}
+.testo h1{font-family:"Arial Black",Arial;font-size:30px;line-height:1.2;color:#0F2A44;margin-bottom:10px}
+.testo h2{font-size:21px;max-width:none;margin:22px 0 8px}
+.testo ol{padding-left:22px}.testo li{margin:6px 0}
+.testo details{border-bottom:1px solid #e3e7ee;padding:10px 0}.testo summary{font-weight:700;cursor:pointer}
+.altri{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.altri a{background:#fffbe6;border:1px solid #ffd43b;border-radius:20px;padding:6px 12px;color:#0F2A44;text-decoration:none;font-weight:700;font-size:14px}
+.bott{display:inline-block;margin-top:18px;background:#ffd43b;color:#0F2A44;font-family:"Arial Black",Arial;text-decoration:none;padding:12px 26px;border-radius:12px;box-shadow:0 4px 0 #c9a200}
+.lingue a{margin-left:6px;font-size:13px;color:#3d5168}
+html[lang=ar] .foglio h2,html[lang=ar] .sotto,html[lang=ar] .card,html[lang=ar] .call,html[lang=ar] .cbox,html[lang=ar] .liv p,html[lang=ar] .cliente,html[lang=ar] .vede,html[lang=ar] .testo,html[lang=ar] .mosaico span{direction:rtl}
+html[lang=ar] .testo{text-align:right}html[lang=ar] .testo ol{padding-left:0;padding-right:22px}
+</style></head><body>
+<div class="barra"><a href="/ar/scopri/"><img src="/scopri/img/logo.png" alt="">Ceck</a><a href="/ar/scopri/">شاهد كل الأوراق ←</a></div>
+<div class="testo"><h1>رفع القياسات، مباشرة على الصورة</h1><p>صوّر الجدار بهاتفك واكتب الأبعاد عليه. تبقى القياسات هناك، مرتبطة بالغرفة الصحيحة.</p></div>
+<section class="foglio"><div class="num">2</div>
+  <h2>القياسات <em>على الصورة</em></h2>
+  <p class="sotto">صوّر الجدار واكتب الأبعاد عليه. تبقى هناك، ويراها كل الفريق.</p>
+  <div class="ph"><img src="/scopri/img/misure.jpg">
+    <svg viewBox="0 0 1200 675" style="position:absolute;inset:0;width:100%;height:100%"><defs><clipPath id="lente"><circle cx="150" cy="470" r="100"/></clipPath><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffd43b"/></marker></defs><style>.ql{stroke:#ffd43b;stroke-width:4}.qe{stroke:#ffd43b;stroke-width:3}.qb{fill:#0F2A44}.qt{fill:#ffd43b;font:900 22px Arial Black,Arial;text-anchor:middle}</style><line x1="258" y1="118" x2="940" y2="118" class="ql"/><line x1="258" y1="93" x2="258" y2="135" class="qe"/><line x1="940" y1="93" x2="940" y2="135" class="qe"/><rect x="547.0" y="101.0" width="104" height="34" rx="9" class="qb"/><text x="599.0" y="126.0" class="qt">3,20 m</text><line x1="282" y1="93" x2="282" y2="500" class="ql"/><line x1="258" y1="93" x2="300" y2="93" class="qe"/><line x1="258" y1="500" x2="300" y2="500" class="qe"/><rect x="230.0" y="279.5" width="104" height="34" rx="9" class="qb"/><text x="282.0" y="304.5" class="qt">2,70 m</text><line x1="461" y1="412" x2="746" y2="412" class="ql"/><line x1="461" y1="388" x2="461" y2="428" class="qe"/><line x1="746" y1="388" x2="746" y2="428" class="qe"/><rect x="565.5" y="395.0" width="76" height="34" rx="9" class="qb"/><text x="603.5" y="420.0" class="qt">1,40</text><line x1="768" y1="143" x2="768" y2="388" class="ql"/><line x1="746" y1="143" x2="786" y2="143" class="qe"/><line x1="746" y1="388" x2="786" y2="388" class="qe"/><rect x="730.0" y="248.5" width="76" height="34" rx="9" class="qb"/><text x="768.0" y="273.5" class="qt">1,10</text><image href="/scopri/img/misure.jpg" x="-624" y="191" width="3600" height="2025" clip-path="url(#lente)"/><circle cx="150" cy="470" r="100" fill="none" stroke="#fff" stroke-width="8"/><circle cx="150" cy="470" r="100" fill="none" stroke="#0F2A44" stroke-width="3"/><line x1="120" y1="470" x2="180" y2="470" stroke="#ff5a4a" stroke-width="3"/><line x1="150" y1="440" x2="150" y2="500" stroke="#ff5a4a" stroke-width="3"/><circle cx="150" cy="470" r="7" fill="none" stroke="#ff5a4a" stroke-width="3"/><line x1="196" y1="384" x2="254" y2="99" stroke="#ffd43b" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#fr)"/><circle cx="258" cy="93" r="6" fill="#ff5a4a" stroke="#fff" stroke-width="2"/></svg>
+    <div class="call s" style="left:3%;top:86%">🔍 اضغط: العدسة تُظهر النقطة بدقة</div>
+    <div class="call" style="right:3%;bottom:5%">👷 كل الفريق يراها</div>
+  </div>
+  <div class="corpo" style="flex-direction:row">
+    <div class="card" style="flex:1.1;padding:1.2cqw;position:relative"><img src="/scopri/img/camera.jpg" style="width:100%;height:100%;object-fit:contain"><div class="call b" style="left:30%;top:6%">🪟 النافذة نفسها على المخطط</div></div>
+    <div class="card" style="flex:1"><h4>غرفة النوم · جدار النافذة</h4>العرض 3.20 m<br>الارتفاع 2.70 m<br>نافذة 1.40 × 1.10<br>عتبة النافذة على 0.90 m<br><br><span style="color:#7a8899">صورة من Marco، اليوم 8:42</span></div>
+  </div>
+  <div class="marchio"><img src="/scopri/img/logo.png">Ceck</div>
+</section>
+<div class="testo"><ol><li>التقط صورة الجدار من الموقع.</li><li>اضغط على نقطتين: عدسة مكبّرة تُظهر لك بدقة أين يصل القياس، من زاوية إلى زاوية.</li><li>اكتب القياس: العرض، الارتفاع، النوافذ، العتبات. يراه كل الفريق، حتى في المكتب.</li></ol><h2>الأسئلة الشائعة</h2><details open><summary>هل أحتاج متر ليزر؟</summary><p>لا: تأخذ القياس كالمعتاد وتكتبه على الصورة. يرتّبه Ceck ويربطه بالمخطط.</p></details><details open><summary>ما فائدة العدسة؟</summary><p>عندما تضغط على الصورة، تكبّر العدسة النقطة: تضع البُعد بدقة على الزاوية.</p></details><details open><summary>هل تضيع القياسات؟</summary><p>لا: تبقى على الصورة، في الغرفة الصحيحة، طوال مدة المشروع.</p></details><a class="bott" href="https://app.ceck.me/iscriviti?lang=en">جرّبه مجانًا 21 يومًا ←</a><h2>أشياء أخرى يفعلها Ceck</h2><div class="altri"><a href="/ar/scopri/construction-drawings/">1 · إدارة مخططات المشروع، على مستويات</a><a href="/ar/scopri/snagging-list/">3 · قائمة عيوب الموقع: صورة، مخطط، ومن يصلح</a><a href="/ar/scopri/construction-hours/">4 · الساعات المخططة والساعات المنجزة، لكل بند عمل</a><a href="/ar/scopri/construction-schedule/">5 · جدول عمل الفريق: من يعمل ماذا، كل يوم</a><a href="/ar/scopri/daily-site-report/">6 · في المساء التقرير اليومي جاهز ومكتوب</a><a href="/ar/scopri/site-material-orders/">7 · المواد، تُطلب مباشرة من الموقع</a><a href="/ar/scopri/site-roles-subcontractors/">8 · كل شخص في مكانه، بالتسلسل</a><a href="/ar/scopri/multilingual-site-team/">9 · كلٌّ بلغته</a><a href="/ar/scopri/">شاهد كل الأوراق</a></div><div class="lingue" style="margin-top:14px"><a href="/scopri/misure-sulla-foto/" hreflang="it">IT</a><a href="/fr/scopri/releve-de-cotes-chantier/" hreflang="fr">FR</a><a href="/en/scopri/site-measurements-on-photo/" hreflang="en">EN</a><a href="/es/scopri/mediciones-en-obra/" hreflang="es">ES</a><a href="/de/scopri/aufmass-baustelle/" hreflang="de">DE</a><a href="/pl/scopri/pomiary-na-budowie/" hreflang="pl">PL</a><a href="/ro/scopri/releveu-masuratori-santier/" hreflang="ro">RO</a><a href="/tl/scopri/sukat-sa-site/" hreflang="tl">PH</a></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل أحتاج متر ليزر؟", "acceptedAnswer": {"@type": "Answer", "text": "لا: تأخذ القياس كالمعتاد وتكتبه على الصورة. يرتّبه Ceck ويربطه بالمخطط."}}, {"@type": "Question", "name": "ما فائدة العدسة؟", "acceptedAnswer": {"@type": "Answer", "text": "عندما تضغط على الصورة، تكبّر العدسة النقطة: تضع البُعد بدقة على الزاوية."}}, {"@type": "Question", "name": "هل تضيع القياسات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا: تبقى على الصورة، في الغرفة الصحيحة، طوال مدة المشروع."}}]}</script>
+</body></html>

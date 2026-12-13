@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ore di cantiere: previste e fatte per ogni lavorazione | Ceck</title>
+<meta name="description" content="Per ogni lavorazione vedi le ore previste e quelle fatte. Sai sempre a che punto sei, e Ceck ti avvisa se sfori.">
+<link rel="canonical" href="https://ceck.me/scopri/ore-cantiere/"><link rel="alternate" hreflang="it" href="https://ceck.me/scopri/ore-cantiere/"><link rel="alternate" hreflang="fr" href="https://ceck.me/fr/scopri/suivi-des-heures-chantier/"><link rel="alternate" hreflang="en" href="https://ceck.me/en/scopri/construction-timesheet/"><link rel="alternate" hreflang="es" href="https://ceck.me/es/scopri/control-de-horas-en-obra/"><link rel="alternate" hreflang="de" href="https://ceck.me/de/scopri/stundenzettel-baustelle/"><link rel="alternate" hreflang="pl" href="https://ceck.me/pl/scopri/ewidencja-czasu-pracy-budowa/"><link rel="alternate" hreflang="ro" href="https://ceck.me/ro/scopri/pontaj-santier/"><link rel="alternate" hreflang="ar" href="https://ceck.me/ar/scopri/construction-hours/"><link rel="alternate" hreflang="tl" href="https://ceck.me/tl/scopri/manhours-sa-construction/"><link rel="alternate" hreflang="x-default" href="https://ceck.me/en/scopri/construction-timesheet/">
+<link rel="icon" href="/favicon.svg">
+<meta property="og:title" content="Ore di cantiere: previste e fatte per ogni lavorazione | Ceck"><meta property="og:description" content="Per ogni lavorazione vedi le ore previste e quelle fatte. Sai sempre a che punto sei, e Ceck ti avvisa se sfori."><meta property="og:image" content="https://ceck.me/scopri/img/misure.jpg">
+<script src="/provenienza.js" defer></script>
+<style>
+:root{--blu:#0F2A44;--giallo:#ffd43b;--arancio:#F28C28;--verde:#3fbf7f;--rosso:#ff5a4a;--crema:#fffbe6}
+*{box-sizing:border-box;margin:0}
+body{background:#d9dee6;font-family:"Arial Black","Helvetica Neue",Arial,sans-serif;color:var(--blu);padding:24px 0}
+.foglio{width:min(794px,100vw);aspect-ratio:794/1123;margin:0 auto 28px;background:#fff;position:relative;overflow:hidden;box-shadow:0 8px 30px rgba(15,42,68,.25);display:flex;flex-direction:column;container-type:inline-size;padding:5.5cqw 6cqw 4cqw}
+.num{position:absolute;top:5cqw;right:6cqw;background:var(--blu);color:var(--giallo);width:6cqw;height:6cqw;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.8cqw}
+h2{font-size:5.4cqw;line-height:1.15;letter-spacing:-.01em;max-width:80%}
+h2 em{font-style:normal;background:var(--giallo);padding:0 1cqw;border-radius:1cqw}
+.sotto{font-family:Arial,sans-serif;font-weight:700;font-size:2.15cqw;margin:1.6cqw 0 3cqw;color:#3d5168;line-height:1.35;max-width:85%}
+.ph{position:relative;border-radius:2cqw;overflow:hidden;aspect-ratio:16/9;flex:none}
+.ph>img{width:100%;height:100%;object-fit:cover;display:block}
+.corpo{flex:1;display:flex;flex-direction:column;gap:2.4cqw;margin-top:2.6cqw;min-height:0}
+.card{background:#fff;border:.25cqw solid #e3e7ee;border-radius:2cqw;padding:2.4cqw 2.8cqw;font-family:Arial,sans-serif;font-weight:700;font-size:1.8cqw;line-height:1.45;box-shadow:0 .8cqw 2.4cqw rgba(15,42,68,.08)}
+.card h4{font-family:"Arial Black",Arial;font-size:2cqw;margin-bottom:1cqw}
+.piede{display:flex;gap:1.4cqw;flex-wrap:wrap;margin-top:auto;padding-top:2cqw}
+.piede span{background:var(--crema);border:.25cqw solid var(--giallo);border-radius:10cqw;padding:.7cqw 1.8cqw;font-size:1.65cqw}
+.marchio{position:absolute;right:6cqw;bottom:3.4cqw;display:flex;align-items:center;gap:.8cqw;font-size:1.6cqw;opacity:.55}
+.marchio img{width:2.2cqw}
+.tag{display:inline-block;border-radius:6cqw;padding:.2cqw 1.2cqw;color:#fff;font-size:1.5cqw}
+.q{position:absolute;border-color:var(--giallo);border-style:solid;border-width:0}
+.q b{position:absolute;background:var(--blu);color:var(--giallo);font-size:1.7cqw;padding:.3cqw 1cqw;border-radius:.8cqw;white-space:nowrap}
+.qh{border-top-width:.45cqw}.qh::before,.qh::after{content:"";position:absolute;top:-1.3cqw;width:.45cqw;height:2.2cqw;background:var(--giallo)}.qh::before{left:0}.qh::after{right:0}
+.qh b{left:50%;top:0;transform:translate(-50%,-50%)}
+.qv{border-left-width:.45cqw}.qv::before,.qv::after{content:"";position:absolute;left:-1.3cqw;height:.45cqw;width:2.2cqw;background:var(--giallo)}.qv::before{top:0}.qv::after{bottom:0}
+.qv b{top:50%;left:0;transform:translate(-50%,-50%)}
+.cerchio{position:absolute;border:.6cqw solid var(--rosso);border-radius:50%;box-shadow:0 0 0 .3cqw #fff}
+.pin{position:absolute;width:3.6cqw;height:3.6cqw;background:var(--rosso);border-radius:50% 50% 50% 0;transform:translate(-50%,-100%) rotate(-45deg);display:flex;align-items:center;justify-content:center;border:.35cqw solid #fff;box-shadow:0 .5cqw 1cqw rgba(0,0,0,.3)}
+.pin i{transform:rotate(45deg);color:#fff;font-style:normal;font-size:1.7cqw}
+.riga{display:flex;align-items:center;gap:1.6cqw;margin:1cqw 0;font-size:1.9cqw}
+.riga>span:first-child{width:10cqw}
+.bar{flex:1;height:2.4cqw;border-radius:2cqw;background:#e9edf2;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:2cqw}
+.riga b{width:7cqw;text-align:right;font-size:2.4cqw}
+table{width:100%;border-collapse:collapse}
+.gantt th{font-size:1.5cqw;color:#7a8899;padding-bottom:.8cqw;font-weight:700}.gantt th:first-child{width:12cqw;text-align:left}
+.gantt td{padding:.4cqw .2cqw}
+.gantt td div{height:2.6cqw;border-radius:.7cqw;color:#fff;font-size:1.45cqw;display:flex;align-items:center;padding-left:.8cqw;white-space:nowrap;overflow:hidden}
+.lista li{list-style:none;display:flex;justify-content:space-between;gap:2cqw;padding:.8cqw 0;border-bottom:.2cqw solid #eef1f5}
+.doc td{padding:.8cqw 0;border-bottom:.2cqw solid #eef1f5}.doc td:last-child{text-align:right}
+.livelli{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2.4cqw;flex:1;min-height:0}
+.liv{border-radius:2cqw;overflow:hidden;border:.25cqw solid #e3e7ee;display:flex;flex-direction:column;background:#fff;min-height:0}
+.liv .img{flex:1;min-height:0;position:relative}
+.liv .img img{width:100%;height:100%;object-fit:cover;display:block}
+.liv .img img.disegno{object-fit:contain;padding:.8cqw}
+.liv p{padding:1.2cqw 1.8cqw;font-size:1.8cqw;color:#fff;line-height:1.25}
+.liv p small{display:block;font-family:Arial;font-weight:700;font-size:1.5cqw;opacity:.9}
+.gradino{border-radius:1.4cqw;padding:1.2cqw 2cqw;color:#fff;font-family:Arial;font-weight:700;font-size:1.75cqw;line-height:1.3}
+.gradino b{font-family:"Arial Black";font-size:2cqw;display:block}
+.cop{background:linear-gradient(160deg,var(--blu) 0 60%,#183c5f 100%);color:#fff}
+.cop h2{font-size:7cqw;color:#fff}.cop h2 em{color:var(--blu)}.cop .sotto{color:#cfe0f2;font-size:2.4cqw}
+.mosaico{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:1.8cqw;min-height:0}
+.mosaico div{border-radius:2cqw;overflow:hidden;position:relative;background:#fff}.mosaico img{width:100%;height:100%;object-fit:cover;display:block}
+.mosaico span{position:absolute;left:1.4cqw;bottom:1.4cqw;background:var(--giallo);color:var(--blu);font-size:1.8cqw;padding:.5cqw 1.4cqw;border-radius:1.4cqw}
+.cta{display:block;width:fit-content;margin:3cqw auto 0;background:var(--giallo);color:var(--blu);text-decoration:none;font-size:2.4cqw;padding:1.4cqw 4cqw;border-radius:1.6cqw;box-shadow:0 .5cqw 0 #c9a200}
+.call{position:absolute;background:var(--giallo);color:var(--blu);font-size:1.6cqw;padding:.5cqw 1.4cqw;border-radius:1.4cqw;box-shadow:0 .4cqw 1cqw rgba(0,0,0,.25);white-space:nowrap;z-index:2}
+.call::before{content:"";position:absolute;width:1.4cqw;height:1.4cqw;background:var(--giallo);transform:rotate(45deg)}
+.call.g::before{left:-.6cqw;top:calc(50% - .7cqw)}.call.d::before{right:-.6cqw;top:calc(50% - .7cqw)}.call.s::before{top:-.6cqw;left:calc(50% - .7cqw)}.call.b::before{bottom:-.6cqw;left:calc(50% - .7cqw)}
+.ph.alta{aspect-ratio:auto;flex:1;min-height:0}
+.corpo.fisso{flex:none}
+.cascata{flex:1;position:relative;display:flex;flex-direction:column;justify-content:space-evenly;padding-left:6cqw}
+.cliv{position:relative;display:flex;align-items:center;gap:2cqw}
+.cbox{width:48cqw;border-radius:1.6cqw;padding:2.2cqw 2.6cqw;color:#fff;font-family:Arial;font-weight:700;font-size:1.75cqw;line-height:1.3;box-shadow:0 .6cqw 0 rgba(0,0,0,.15)}
+.cbox b{font-family:"Arial Black";font-size:2.3cqw;display:block}
+.vede{font-family:Arial;font-weight:700;font-size:1.6cqw;color:#3d5168;white-space:nowrap}
+.gomito{position:absolute;left:-5.4cqw;top:-8.6cqw;width:4.6cqw;height:11.6cqw;border-left:.5cqw solid #9aa7b6;border-bottom:.5cqw solid #9aa7b6;border-bottom-left-radius:1.6cqw}
+.gomito::after{content:"▶";position:absolute;right:-1.6cqw;bottom:-1.55cqw;color:#9aa7b6;font-size:2.4cqw;line-height:1}
+.cfreccia{position:absolute;left:0;top:2cqw;bottom:16cqw;width:3.6cqw;background:linear-gradient(#0F2A44,#2f9c66);border-radius:2cqw 2cqw 0 0;display:flex;align-items:center;justify-content:center}
+.cfreccia::after{content:"";position:absolute;bottom:-3cqw;left:-1cqw;border:2.8cqw solid transparent;border-top:3cqw solid #2f9c66;border-bottom:0}
+.cfreccia span{writing-mode:vertical-rl;transform:rotate(180deg);color:#fff;font-family:Arial;font-weight:700;font-size:1.45cqw;white-space:nowrap}
+.cliente{margin-top:2cqw;border:.3cqw dashed #9aa7b6;border-radius:1.6cqw;padding:1.6cqw 2.4cqw;font-family:Arial;font-weight:700;font-size:1.7cqw}
+.cliente b{font-family:"Arial Black"}
+
+.barra{max-width:794px;margin:0 auto 18px;display:flex;justify-content:space-between;align-items:center;font-family:Arial,sans-serif;font-weight:700;padding:0 12px}
+.barra a{color:#0F2A44;text-decoration:none}.barra img{width:34px;border-radius:8px;vertical-align:middle;margin-right:8px}
+.testo{width:min(794px,100vw);margin:0 auto 28px;background:#fff;padding:34px 46px;font-family:Arial,sans-serif;color:#22364d;line-height:1.6;font-size:17px;box-shadow:0 8px 30px rgba(15,42,68,.12)}
+.testo h1{font-family:"Arial Black",Arial;font-size:30px;line-height:1.2;color:#0F2A44;margin-bottom:10px}
+.testo h2{font-size:21px;max-width:none;margin:22px 0 8px}
+.testo ol{padding-left:22px}.testo li{margin:6px 0}
+.testo details{border-bottom:1px solid #e3e7ee;padding:10px 0}.testo summary{font-weight:700;cursor:pointer}
+.altri{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.altri a{background:#fffbe6;border:1px solid #ffd43b;border-radius:20px;padding:6px 12px;color:#0F2A44;text-decoration:none;font-weight:700;font-size:14px}
+.bott{display:inline-block;margin-top:18px;background:#ffd43b;color:#0F2A44;font-family:"Arial Black",Arial;text-decoration:none;padding:12px 26px;border-radius:12px;box-shadow:0 4px 0 #c9a200}
+.lingue a{margin-left:6px;font-size:13px;color:#3d5168}
+html[lang=ar] .foglio h2,html[lang=ar] .sotto,html[lang=ar] .card,html[lang=ar] .call,html[lang=ar] .cbox,html[lang=ar] .liv p,html[lang=ar] .cliente,html[lang=ar] .vede,html[lang=ar] .testo,html[lang=ar] .mosaico span{direction:rtl}
+html[lang=ar] .testo{text-align:right}html[lang=ar] .testo ol{padding-left:0;padding-right:22px}
+</style></head><body>
+<div class="barra"><a href="/scopri/"><img src="/scopri/img/logo.png" alt="">Ceck</a><a href="/scopri/">Guarda tutti i fogli →</a></div>
+<div class="testo"><h1>Ore previste e ore fatte, per ogni lavorazione</h1><p>Per ogni lavorazione vedi le ore previste e quelle già fatte. Sai sempre a che punto sei.</p></div>
+<section class="foglio"><div class="num">4</div>
+  <h2>Ore <em>previste</em> e ore fatte</h2>
+  <p class="sotto">Rasatura della camera: previste 8 ore, ne sono passate 2. Sai sempre a che punto sei.</p>
+  <div class="ph alta"><img src="/scopri/img/ore.jpg"><div class="call g" style="left:64%;top:30%">⏱ rasatura: 2 ore su 8</div></div>
+  <div class="corpo fisso">
+    <div class="card"><h4>Rasatura camera</h4>
+      <div class="riga"><span>Previste</span><div class="bar"><i style="width:100%;background:var(--blu)"></i></div><b>8 h</b></div>
+      <div class="riga"><span>Fatte</span><div class="bar"><i style="width:25%;background:var(--verde)"></i></div><b style="color:var(--verde)">2 h</b></div>
+      <div class="riga"><span>Restano</span><div class="bar"><i style="width:75%;background:var(--giallo)"></i></div><b>6 h</b></div>
+      <div style="margin-top:1cqw;display:flex;gap:1.2cqw;align-items:center"><span class="tag" style="background:var(--verde)">✅ nei tempi</span><span style="color:#7a8899">se sfori, Ceck ti avvisa · le ore le segna il capocantiere</span></div>
+    </div>
+  </div>
+  <div class="marchio"><img src="/scopri/img/logo.png">Ceck</div>
+</section>
+<div class="testo"><ol><li>Per ogni lavorazione scrivi le ore previste, per esempio rasatura della camera: 8 ore.</li><li>Il capocantiere segna le ore della squadra, ogni giorno.</li><li>Le barre mostrano subito quanto è fatto e quanto resta; se sfori, Ceck ti avvisa.</li></ol><h2>Domande frequenti</h2><details open><summary>Chi segna le ore?</summary><p>Il capocantiere o il titolare, mai l&#x27;operaio da solo: così le ore sono sicure.</p></details><details open><summary>Le ore finiscono nel rapportino?</summary><p>Sì, ogni sera, insieme ai lavori e alle foto.</p></details><details open><summary>Funziona anche per chi lavora da solo?</summary><p>Sì: segni le tue ore e vedi se il lavoro rientra nel preventivo.</p></details><a class="bott" href="https://app.ceck.me/iscriviti?lang=it">Prova gratis 21 giorni →</a><h2>Le altre cose che fa Ceck</h2><div class="altri"><a href="/scopri/disegni-cantiere/">1 · I disegni del cantiere, a livelli</a><a href="/scopri/misure-sulla-foto/">2 · Il rilievo delle misure, direttamente sulla foto</a><a href="/scopri/difetti-cantiere/">3 · I difetti del cantiere: foto, piantina, chi ripara</a><a href="/scopri/planning-cantiere/">5 · Il planning della squadra: chi fa cosa, ogni giorno</a><a href="/scopri/rapportino-giornaliero/">6 · La sera il rapportino è già scritto</a><a href="/scopri/ordine-materiale-cantiere/">7 · Il materiale, ordinato direttamente dal cantiere</a><a href="/scopri/ruoli-cantiere-subappalto/">8 · Ogni persona al suo posto, a cascata</a><a href="/scopri/squadra-in-piu-lingue/">9 · Ognuno nella sua lingua</a><a href="/scopri/">Guarda tutti i fogli</a></div><div class="lingue" style="margin-top:14px"><a href="/fr/scopri/suivi-des-heures-chantier/" hreflang="fr">FR</a><a href="/en/scopri/construction-timesheet/" hreflang="en">EN</a><a href="/es/scopri/control-de-horas-en-obra/" hreflang="es">ES</a><a href="/de/scopri/stundenzettel-baustelle/" hreflang="de">DE</a><a href="/pl/scopri/ewidencja-czasu-pracy-budowa/" hreflang="pl">PL</a><a href="/ro/scopri/pontaj-santier/" hreflang="ro">RO</a><a href="/ar/scopri/construction-hours/" hreflang="ar">AR</a><a href="/tl/scopri/manhours-sa-construction/" hreflang="tl">PH</a></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Chi segna le ore?", "acceptedAnswer": {"@type": "Answer", "text": "Il capocantiere o il titolare, mai l'operaio da solo: così le ore sono sicure."}}, {"@type": "Question", "name": "Le ore finiscono nel rapportino?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, ogni sera, insieme ai lavori e alle foto."}}, {"@type": "Question", "name": "Funziona anche per chi lavora da solo?", "acceptedAnswer": {"@type": "Answer", "text": "Sì: segni le tue ore e vedi se il lavoro rientra nel preventivo."}}]}</script>
+</body></html>
